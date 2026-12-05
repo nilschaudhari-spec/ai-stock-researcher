@@ -3,6 +3,7 @@ import "./globals.css";
 import { AuthBanner } from "@/components/layout/auth_banner";
 import { Sidebar } from "@/components/layout/sidebar";
 import { Topbar } from "@/components/layout/topbar";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "Agentic AI Stock Market Researcher (NSE | BSE | MCX)",
@@ -23,6 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </main>
           </div>
         </div>
+        <Analytics />
       </body>
     </html>
   );
